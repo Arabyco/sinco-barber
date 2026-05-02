@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SINCO — Premium Grooming Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Neue+Haas+Grotesk+Display+Pro:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <!-- Fallback fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ CURSOR ═══════════════════════════════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ═══════════════════════════════ NAVBAR ══════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo" aria-label="SINCO Barber">
+        <svg class="logo-svg" viewBox="0 0 160 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Scissors icon mark -->
+          <g class="logo-mark">
+            <!-- Top blade -->
+            <path d="M4 10 Q10 14 16 22" stroke="#b8a87a" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+            <!-- Bottom blade -->
+            <path d="M4 34 Q10 30 16 22" stroke="#b8a87a" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+            <!-- Pivot screw -->
+            <circle cx="16" cy="22" r="1.8" fill="#b8a87a"/>
+            <!-- Handle loops top -->
+            <circle cx="5.5" cy="8.5" r="3.5" stroke="#b8a87a" stroke-width="1.4" fill="none"/>
+            <!-- Handle loops bottom -->
+            <circle cx="5.5" cy="35.5" r="3.5" stroke="#b8a87a" stroke-width="1.4" fill="none"/>
+            <!-- Extension lines -->
+            <line x1="16" y1="22" x2="28" y2="22" stroke="#b8a87a" stroke-width="1" opacity="0.4"/>
+          </g>
+          <!-- SINCO wordmark -->
+          <text x="34" y="28" font-family="'Playfair Display', Georgia, serif" font-size="18" font-weight="400" letter-spacing="6" fill="#f5f5f0">SINCO</text>
+          <!-- Tagline -->
+          <text x="34" y="38" font-family="'Jost', system-ui, sans-serif" font-size="6.5" font-weight="300" letter-spacing="4" fill="#b8a87a">BARBER · ATELIER</text>
+        </svg>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">Book Now</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#services" class="mob-link">Services</a></li>
+      <li><a href="#gallery" class="mob-link">Gallery</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="mob-cta">Book Appointment</a>
+  </div>
+
+  <!-- ═══════════════════════════════ HERO ════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-noise"></div>
+      <div class="hero-gradient"></div>
+      <!-- Decorative lines -->
+      <div class="hero-line hero-line--v1"></div>
+      <div class="hero-line hero-line--v2"></div>
+      <div class="hero-line hero-line--h1"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Est. 2009 — Cairo, Egypt</p>
+      <h1 class="hero-headline reveal-up">
+        <span class="hero-headline__line">The Art of</span>
+        <span class="hero-headline__line hero-headline__line--italic">Precision.</span>
+      </h1>
+      <p class="hero-tagline reveal-up">
+        Where master craftsmanship meets modern luxury.<br />
+        Every cut, a signature.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#services" class="btn btn--primary">Our Services</a>
+        <a href="#about" class="btn btn--ghost">Discover More</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <div class="hero-stat-bar">
+      <div class="stat">
+        <span class="stat__num">15+</span>
+        <span class="stat__label">Years of Mastery</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat__num">8K+</span>
+        <span class="stat__label">Clients Served</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat__num">12</span>
+        <span class="stat__label">Expert Artisans</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap">
+            <!-- Elegant placeholder using CSS art -->
+            <div class="about-img-placeholder">
+              <div class="img-inner">
+                <div class="barber-silhouette"></div>
+                <div class="img-accent"></div>
+              </div>
+            </div>
+            <div class="about-badge">
+              <span class="badge-num">15</span>
+              <span class="badge-label">Years of<br/>Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <p class="section-eyebrow">Our Philosophy</p>
+          <h2 class="section-title">Crafted for the<br /><em>Discerning Few</em></h2>
+          <div class="about-divider"></div>
+          <p class="about-desc">
+            SINCO was born from a singular belief: that grooming is not a routine,
+            but a ritual. In an age of haste, we curate moments of unhurried precision —
+            where every line is deliberate, every detail intentional.
+          </p>
+          <p class="about-desc">
+            Our artisans don't merely cut hair. They sculpt identity. Each visit
+            is a private consultation in craft, tailored exclusively to you.
+          </p>
+          <div class="about-signature">
+            <div class="sig-line"></div>
+            <span>— Karim El-Amin, Founder</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ SERVICES ════════════════════════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Curated <em>Services</em></h2>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card reveal-up" data-delay="0">
+          <div class="card-number">01</div>
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 8C12 8 20 12 24 24C28 36 36 40 36 40" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M36 8C36 8 28 12 24 24C20 36 12 40 12 40" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Signature Cut</h3>
+          <p class="card-desc">A full consultation followed by a precision cut tailored to your bone structure, lifestyle, and aesthetic.</p>
+          <div class="card-price">From <strong>350 EGP</strong></div>
+          <div class="card-hover-line"></div>
+        </article>
+
+        <article class="service-card reveal-up" data-delay="100">
+          <div class="card-number">02</div>
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 32C16 32 18 20 24 16C30 12 34 16 34 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M14 36L22 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="14" cy="38" r="2" fill="currentColor"/>
+              <path d="M32 18C32 18 36 14 38 18C40 22 36 26 32 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Beard Sculpting</h3>
+          <p class="card-desc">Hot-towel treatment, precision shaping with straight razor finishing. The definitive beard ritual.</p>
+          <div class="card-price">From <strong>250 EGP</strong></div>
+          <div class="card-hover-line"></div>
+        </article>
+
+        <article class="service-card reveal-up" data-delay="200">
+          <div class="card-number">03</div>
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="20" width="28" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M18 20V16C18 13.8 19.8 12 22 12H26C28.2 12 30 13.8 30 16V20" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="24" cy="29" r="3" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="card-title">The Full Ritual</h3>
+          <p class="card-desc">Our flagship experience — cut, beard sculpt, scalp massage, and a curated grooming consultation.</p>
+          <div class="card-price">From <strong>550 EGP</strong></div>
+          <div class="card-hover-line"></div>
+        </article>
+
+        <article class="service-card reveal-up" data-delay="300">
+          <div class="card-number">04</div>
+          <div class="card-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 10C24 10 14 16 14 26C14 32 18 36 24 38C30 36 34 32 34 26C34 16 24 10 24 10Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 26C20 26 22 30 28 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Scalp Therapy</h3>
+          <p class="card-desc">A therapeutic scalp treatment with premium oils and a deep tissue massage to restore and invigorate.</p>
+          <div class="card-price">From <strong>300 EGP</strong></div>
+          <div class="card-hover-line"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ GALLERY ═════════════════════════════════ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Our Work</p>
+        <h2 class="section-title">The <em>Gallery</em></h2>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Each item uses CSS to render abstract visual art as placeholder -->
+      <div class="gallery-item reveal-up" data-delay="0">
+        <div class="gal-inner gal--style1">
+          <div class="gal-overlay">
+            <span class="gal-label">Classic Taper</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item reveal-up" data-delay="50">
+        <div class="gal-inner gal--style2">
+          <div class="gal-overlay">
+            <span class="gal-label">Fade & Texture</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--tall reveal-up" data-delay="100">
+        <div class="gal-inner gal--style3">
+          <div class="gal-overlay">
+            <span class="gal-label">Signature Cut</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item reveal-up" data-delay="150">
+        <div class="gal-inner gal--style4">
+          <div class="gal-overlay">
+            <span class="gal-label">Beard Sculpt</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item gallery-item--wide reveal-up" data-delay="200">
+        <div class="gal-inner gal--style5">
+          <div class="gal-overlay">
+            <span class="gal-label">The Full Ritual</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item reveal-up" data-delay="250">
+        <div class="gal-inner gal--style6">
+          <div class="gal-overlay">
+            <span class="gal-label">Scalp Therapy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ MARQUEE ═════════════════════════════════ -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span>Precision</span><span class="marquee-dot">·</span>
+      <span>Craft</span><span class="marquee-dot">·</span>
+      <span>Excellence</span><span class="marquee-dot">·</span>
+      <span>Ritual</span><span class="marquee-dot">·</span>
+      <span>Identity</span><span class="marquee-dot">·</span>
+      <span>Mastery</span><span class="marquee-dot">·</span>
+      <span>Precision</span><span class="marquee-dot">·</span>
+      <span>Craft</span><span class="marquee-dot">·</span>
+      <span>Excellence</span><span class="marquee-dot">·</span>
+      <span>Ritual</span><span class="marquee-dot">·</span>
+      <span>Identity</span><span class="marquee-dot">·</span>
+      <span>Mastery</span><span class="marquee-dot">·</span>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════ CONTACT ═════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-left reveal-left">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Begin Your<br /><em>Ritual</em></h2>
+          <div class="contact-info">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">14 El-Borsa St, Downtown Cairo</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Hours</span>
+              <span class="info-value">Sat – Thu, 10:00 — 22:00</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Phone</span>
+              <span class="info-value">+20 2 2391 4400</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option>Signature Cut</option>
+                <option>Beard Sculpting</option>
+                <option>The Full Ritual</option>
+                <option>Scalp Therapy</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us how we can serve you…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-icon">→</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <span>✦</span> Your message has been received. We'll be in touch shortly.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ FOOTER ══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="footer-logo-svg" viewBox="0 0 160 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g class="logo-mark">
+              <path d="M4 10 Q10 14 16 22" stroke="#b8a87a" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              <path d="M4 34 Q10 30 16 22" stroke="#b8a87a" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              <circle cx="16" cy="22" r="1.8" fill="#b8a87a"/>
+              <circle cx="5.5" cy="8.5" r="3.5" stroke="#b8a87a" stroke-width="1.4" fill="none"/>
+              <circle cx="5.5" cy="35.5" r="3.5" stroke="#b8a87a" stroke-width="1.4" fill="none"/>
+              <line x1="16" y1="22" x2="28" y2="22" stroke="#b8a87a" stroke-width="1" opacity="0.4"/>
+            </g>
+            <text x="34" y="28" font-family="'Playfair Display', Georgia, serif" font-size="18" font-weight="400" letter-spacing="6" fill="#f5f5f0">SINCO</text>
+            <text x="34" y="38" font-family="'Jost', system-ui, sans-serif" font-size="6.5" font-weight="300" letter-spacing="4" fill="#b8a87a">BARBER · ATELIER</text>
+          </svg>
+        </div>
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="5"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 SINCO Barber Atelier. All rights reserved.</span>
+        <span>Crafted with intention.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
